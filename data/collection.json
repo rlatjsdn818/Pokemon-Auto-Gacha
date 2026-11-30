@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 368,
-  "updatedAt": "2026-11-30T02:57:54.005Z",
+  "totalPulls": 369,
+  "updatedAt": "2026-11-30T12:54:45.921Z",
   "lastPull": {
-    "id": 412,
-    "name": "burmy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/412.png",
+    "id": 650,
+    "name": "chespin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
     "types": [
-      "bug"
+      "grass"
     ],
-    "totalStats": 224,
+    "totalStats": 313,
     "grade": "N",
-    "pulledAt": "2026-11-30T02:57:54.005Z"
+    "pulledAt": "2026-11-30T12:54:45.921Z"
   },
   "pulls": [
+    {
+      "id": 650,
+      "name": "chespin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 313,
+      "grade": "N",
+      "pulledAt": "2026-11-30T12:54:45.921Z"
+    },
     {
       "id": 412,
       "name": "burmy",
@@ -119,18 +130,6 @@
       "totalStats": 384,
       "grade": "N",
       "pulledAt": "2026-11-27T20:15:14.664Z"
-    },
-    {
-      "id": 777,
-      "name": "togedemaru",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png",
-      "types": [
-        "electric",
-        "steel"
-      ],
-      "totalStats": 435,
-      "grade": "R",
-      "pulledAt": "2026-11-27T11:34:28.535Z"
     }
   ],
   "pokemon": {
@@ -3101,6 +3100,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T21:17:26.786Z",
       "lastPulledAt": "2026-11-22T21:17:26.786Z"
+    },
+    "650": {
+      "id": 650,
+      "name": "chespin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 313,
+      "grade": "N",
+      "pulledAt": "2026-11-30T12:54:45.921Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T12:54:45.921Z",
+      "lastPulledAt": "2026-11-30T12:54:45.921Z"
     },
     "651": {
       "id": 651,
