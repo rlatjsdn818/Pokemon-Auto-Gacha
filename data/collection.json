@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-11-30T12:54:45.921Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-12-01T03:21:03.314Z",
   "lastPull": {
-    "id": 650,
-    "name": "chespin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/650.png",
+    "id": 461,
+    "name": "weavile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
     "types": [
-      "grass"
+      "dark",
+      "ice"
     ],
-    "totalStats": 313,
-    "grade": "N",
-    "pulledAt": "2026-11-30T12:54:45.921Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-01T03:21:03.314Z"
   },
   "pulls": [
+    {
+      "id": 461,
+      "name": "weavile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+      "types": [
+        "dark",
+        "ice"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-01T03:21:03.314Z"
+    },
     {
       "id": 650,
       "name": "chespin",
@@ -118,18 +131,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-11-28T02:42:25.431Z"
-    },
-    {
-      "id": 536,
-      "name": "palpitoad",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/536.png",
-      "types": [
-        "water",
-        "ground"
-      ],
-      "totalStats": 384,
-      "grade": "N",
-      "pulledAt": "2026-11-27T20:15:14.664Z"
     }
   ],
   "pokemon": {
@@ -2280,10 +2281,10 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-09-20T14:49:09.319Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-09-20T14:49:09.319Z",
-      "lastPulledAt": "2026-11-05T12:13:42.774Z"
+      "lastPulledAt": "2026-12-01T03:21:03.314Z"
     },
     "465": {
       "id": 465,
