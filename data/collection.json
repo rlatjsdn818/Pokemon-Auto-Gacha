@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 370,
-  "updatedAt": "2026-12-01T03:21:03.314Z",
+  "totalPulls": 371,
+  "updatedAt": "2026-12-01T21:41:09.357Z",
   "lastPull": {
-    "id": 461,
-    "name": "weavile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
+    "id": 751,
+    "name": "dewpider",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/751.png",
     "types": [
-      "dark",
-      "ice"
+      "water",
+      "bug"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-12-01T03:21:03.314Z"
+    "totalStats": 269,
+    "grade": "N",
+    "pulledAt": "2026-12-01T21:41:09.357Z"
   },
   "pulls": [
+    {
+      "id": 751,
+      "name": "dewpider",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/751.png",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "totalStats": 269,
+      "grade": "N",
+      "pulledAt": "2026-12-01T21:41:09.357Z"
+    },
     {
       "id": 461,
       "name": "weavile",
@@ -119,18 +131,6 @@
       "totalStats": 411,
       "grade": "R",
       "pulledAt": "2026-11-28T10:54:44.859Z"
-    },
-    {
-      "id": 995,
-      "name": "iron-thorns",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/995.png",
-      "types": [
-        "rock",
-        "electric"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-11-28T02:42:25.431Z"
     }
   ],
   "pokemon": {
@@ -3515,10 +3515,10 @@
       "totalStats": 269,
       "grade": "N",
       "pulledAt": "2026-11-19T04:27:14.642Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-19T04:27:14.642Z",
-      "lastPulledAt": "2026-11-19T04:27:14.642Z"
+      "lastPulledAt": "2026-12-01T21:41:09.357Z"
     },
     "752": {
       "id": 752,
