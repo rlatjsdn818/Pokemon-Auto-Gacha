@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 372,
-  "updatedAt": "2026-12-02T17:02:02.518Z",
+  "totalPulls": 373,
+  "updatedAt": "2026-12-03T18:45:18.227Z",
   "lastPull": {
-    "id": 932,
-    "name": "nacli",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
+    "id": 167,
+    "name": "spinarak",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
     "types": [
-      "rock"
+      "bug",
+      "poison"
     ],
-    "totalStats": 280,
+    "totalStats": 250,
     "grade": "N",
-    "pulledAt": "2026-12-02T17:02:02.518Z"
+    "pulledAt": "2026-12-03T18:45:18.227Z"
   },
   "pulls": [
+    {
+      "id": 167,
+      "name": "spinarak",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-03T18:45:18.227Z"
+    },
     {
       "id": 932,
       "name": "nacli",
@@ -117,18 +130,6 @@
       "totalStats": 476,
       "grade": "R",
       "pulledAt": "2026-11-28T23:56:59.814Z"
-    },
-    {
-      "id": 284,
-      "name": "masquerain",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 454,
-      "grade": "R",
-      "pulledAt": "2026-11-28T18:35:01.364Z"
     }
   ],
   "pokemon": {
@@ -921,6 +922,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-03T18:31:33.543Z",
       "lastPulledAt": "2026-11-03T18:31:33.543Z"
+    },
+    "167": {
+      "id": 167,
+      "name": "spinarak",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-03T18:45:18.227Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-03T18:45:18.227Z",
+      "lastPulledAt": "2026-12-03T18:45:18.227Z"
     },
     "168": {
       "id": 168,
