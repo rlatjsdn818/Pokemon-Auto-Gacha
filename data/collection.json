@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-12-03T18:45:18.227Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-04T09:49:27.500Z",
   "lastPull": {
-    "id": 167,
-    "name": "spinarak",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
+    "id": 242,
+    "name": "blissey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
     "types": [
-      "bug",
-      "poison"
+      "normal"
     ],
-    "totalStats": 250,
-    "grade": "N",
-    "pulledAt": "2026-12-03T18:45:18.227Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-12-04T09:49:27.500Z"
   },
   "pulls": [
+    {
+      "id": 242,
+      "name": "blissey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-04T09:49:27.500Z"
+    },
     {
       "id": 167,
       "name": "spinarak",
@@ -118,18 +128,6 @@
       "totalStats": 275,
       "grade": "N",
       "pulledAt": "2026-11-29T05:06:08.337Z"
-    },
-    {
-      "id": 778,
-      "name": "mimikyu-disguised",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/778.png",
-      "types": [
-        "ghost",
-        "fairy"
-      ],
-      "totalStats": 476,
-      "grade": "R",
-      "pulledAt": "2026-11-28T23:56:59.814Z"
     }
   ],
   "pokemon": {
@@ -1279,6 +1277,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T20:02:45.090Z",
       "lastPulledAt": "2026-10-31T07:31:19.044Z"
+    },
+    "242": {
+      "id": 242,
+      "name": "blissey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-04T09:49:27.500Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T09:49:27.500Z",
+      "lastPulledAt": "2026-12-04T09:49:27.500Z"
     },
     "243": {
       "id": 243,
