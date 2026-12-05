@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 376,
-  "updatedAt": "2026-12-05T01:09:02.336Z",
+  "totalPulls": 377,
+  "updatedAt": "2026-12-05T08:58:22.377Z",
   "lastPull": {
-    "id": 326,
-    "name": "grumpig",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
+    "id": 16,
+    "name": "pidgey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
     "types": [
-      "psychic"
+      "normal",
+      "flying"
     ],
-    "totalStats": 470,
-    "grade": "R",
-    "pulledAt": "2026-12-05T01:09:02.336Z"
+    "totalStats": 251,
+    "grade": "N",
+    "pulledAt": "2026-12-05T08:58:22.377Z"
   },
   "pulls": [
+    {
+      "id": 16,
+      "name": "pidgey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 251,
+      "grade": "N",
+      "pulledAt": "2026-12-05T08:58:22.377Z"
+    },
     {
       "id": 326,
       "name": "grumpig",
@@ -116,17 +129,6 @@
       "totalStats": 224,
       "grade": "N",
       "pulledAt": "2026-11-30T02:57:54.005Z"
-    },
-    {
-      "id": 522,
-      "name": "blitzle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/522.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 295,
-      "grade": "N",
-      "pulledAt": "2026-11-29T21:40:55.038Z"
     }
   ],
   "pokemon": {
@@ -203,10 +205,10 @@
       "totalStats": 251,
       "grade": "N",
       "pulledAt": "2026-09-22T11:43:48.628Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T11:43:48.628Z",
-      "lastPulledAt": "2026-11-05T19:58:14.014Z"
+      "lastPulledAt": "2026-12-05T08:58:22.377Z"
     },
     "17": {
       "id": 17,
