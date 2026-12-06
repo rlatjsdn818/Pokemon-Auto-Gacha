@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 379,
-  "updatedAt": "2026-12-05T23:28:34.167Z",
+  "totalPulls": 380,
+  "updatedAt": "2026-12-06T04:09:54.058Z",
   "lastPull": {
-    "id": 990,
-    "name": "iron-treads",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png",
+    "id": 214,
+    "name": "heracross",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png",
     "types": [
-      "ground",
-      "steel"
+      "bug",
+      "fighting"
     ],
-    "totalStats": 570,
+    "totalStats": 500,
     "grade": "SR",
-    "pulledAt": "2026-12-05T23:28:34.167Z"
+    "pulledAt": "2026-12-06T04:09:54.058Z"
   },
   "pulls": [
+    {
+      "id": 214,
+      "name": "heracross",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T04:09:54.058Z"
+    },
     {
       "id": 990,
       "name": "iron-treads",
@@ -119,18 +131,6 @@
       "totalStats": 269,
       "grade": "N",
       "pulledAt": "2026-12-01T21:41:09.357Z"
-    },
-    {
-      "id": 461,
-      "name": "weavile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/461.png",
-      "types": [
-        "dark",
-        "ice"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-01T03:21:03.314Z"
     }
   ],
   "pokemon": {
@@ -1156,6 +1156,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T14:17:57.102Z",
       "lastPulledAt": "2026-10-24T06:25:14.788Z"
+    },
+    "214": {
+      "id": 214,
+      "name": "heracross",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T04:09:54.058Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T04:09:54.058Z",
+      "lastPulledAt": "2026-12-06T04:09:54.058Z"
     },
     "215": {
       "id": 215,
