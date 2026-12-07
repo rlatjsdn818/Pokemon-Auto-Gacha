@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 382,
-  "updatedAt": "2026-12-06T21:24:10.036Z",
+  "totalPulls": 383,
+  "updatedAt": "2026-12-07T02:43:19.684Z",
   "lastPull": {
-    "id": 723,
-    "name": "dartrix",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
+    "id": 100,
+    "name": "voltorb",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
     "types": [
-      "grass",
-      "flying"
+      "electric"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-06T21:24:10.036Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-07T02:43:19.684Z"
   },
   "pulls": [
+    {
+      "id": 100,
+      "name": "voltorb",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-07T02:43:19.684Z"
+    },
     {
       "id": 723,
       "name": "dartrix",
@@ -120,18 +130,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-12-04T09:49:27.500Z"
-    },
-    {
-      "id": 167,
-      "name": "spinarak",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 250,
-      "grade": "N",
-      "pulledAt": "2026-12-03T18:45:18.227Z"
     }
   ],
   "pokemon": {
@@ -578,10 +576,10 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-09-25T08:01:13.540Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-09-25T08:01:13.540Z",
-      "lastPulledAt": "2026-11-06T07:25:41.328Z"
+      "lastPulledAt": "2026-12-07T02:43:19.684Z"
     },
     "102": {
       "id": 102,
