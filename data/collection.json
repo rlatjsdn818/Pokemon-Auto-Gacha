@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 384,
-  "updatedAt": "2026-12-07T12:09:25.145Z",
+  "totalPulls": 385,
+  "updatedAt": "2026-12-08T01:53:53.515Z",
   "lastPull": {
-    "id": 187,
-    "name": "hoppip",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png",
+    "id": 950,
+    "name": "klawf",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png",
     "types": [
-      "grass",
-      "flying"
+      "rock"
     ],
-    "totalStats": 250,
-    "grade": "N",
-    "pulledAt": "2026-12-07T12:09:25.145Z"
+    "totalStats": 450,
+    "grade": "R",
+    "pulledAt": "2026-12-08T01:53:53.515Z"
   },
   "pulls": [
+    {
+      "id": 950,
+      "name": "klawf",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2026-12-08T01:53:53.515Z"
+    },
     {
       "id": 187,
       "name": "hoppip",
@@ -120,18 +130,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-05T01:09:02.336Z"
-    },
-    {
-      "id": 709,
-      "name": "trevenant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/709.png",
-      "types": [
-        "ghost",
-        "grass"
-      ],
-      "totalStats": 474,
-      "grade": "R",
-      "pulledAt": "2026-12-04T18:26:19.878Z"
     }
   ],
   "pokemon": {
@@ -4663,10 +4661,10 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-09-19T05:57:06.338Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T05:57:06.338Z",
-      "lastPulledAt": "2026-11-16T18:25:55.014Z"
+      "lastPulledAt": "2026-12-08T01:53:53.515Z"
     },
     "959": {
       "id": 959,
