@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-09T07:58:27.713Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-09T23:05:44.269Z",
   "lastPull": {
-    "id": 428,
-    "name": "lopunny",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/428.png",
+    "id": 532,
+    "name": "timburr",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
     "types": [
-      "normal"
+      "fighting"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-09T07:58:27.713Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-09T23:05:44.269Z"
   },
   "pulls": [
+    {
+      "id": 532,
+      "name": "timburr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-09T23:05:44.269Z"
+    },
     {
       "id": 428,
       "name": "lopunny",
@@ -117,18 +128,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-06T04:09:54.058Z"
-    },
-    {
-      "id": 990,
-      "name": "iron-treads",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png",
-      "types": [
-        "ground",
-        "steel"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-05T23:28:34.167Z"
     }
   ],
   "pokemon": {
@@ -2695,6 +2694,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-18T08:44:15.683Z",
       "lastPulledAt": "2026-11-18T08:44:15.683Z"
+    },
+    "532": {
+      "id": 532,
+      "name": "timburr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-09T23:05:44.269Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T23:05:44.269Z",
+      "lastPulledAt": "2026-12-09T23:05:44.269Z"
     },
     "533": {
       "id": 533,
