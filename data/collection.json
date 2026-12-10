@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 389,
-  "updatedAt": "2026-12-09T23:05:44.269Z",
+  "totalPulls": 390,
+  "updatedAt": "2026-12-10T11:13:24.615Z",
   "lastPull": {
-    "id": 532,
-    "name": "timburr",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
+    "id": 942,
+    "name": "maschiff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
     "types": [
-      "fighting"
+      "dark"
     ],
-    "totalStats": 305,
+    "totalStats": 340,
     "grade": "N",
-    "pulledAt": "2026-12-09T23:05:44.269Z"
+    "pulledAt": "2026-12-10T11:13:24.615Z"
   },
   "pulls": [
+    {
+      "id": 942,
+      "name": "maschiff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-10T11:13:24.615Z"
+    },
     {
       "id": 532,
       "name": "timburr",
@@ -116,18 +127,6 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-12-06T13:21:02.879Z"
-    },
-    {
-      "id": 214,
-      "name": "heracross",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/214.png",
-      "types": [
-        "bug",
-        "fighting"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T04:09:54.058Z"
     }
   ],
   "pokemon": {
@@ -4658,10 +4657,10 @@
       "totalStats": 340,
       "grade": "N",
       "pulledAt": "2026-10-24T17:36:58.792Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-24T17:36:58.792Z",
-      "lastPulledAt": "2026-11-03T11:22:30.516Z"
+      "lastPulledAt": "2026-12-10T11:13:24.615Z"
     },
     "943": {
       "id": 943,
