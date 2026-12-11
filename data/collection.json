@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-12-11T04:25:25.569Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-12-11T21:10:08.039Z",
   "lastPull": {
-    "id": 973,
-    "name": "flamigo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/973.png",
+    "id": 46,
+    "name": "paras",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
     "types": [
-      "flying",
-      "fighting"
+      "bug",
+      "grass"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-11T04:25:25.569Z"
+    "totalStats": 285,
+    "grade": "N",
+    "pulledAt": "2026-12-11T21:10:08.039Z"
   },
   "pulls": [
+    {
+      "id": 46,
+      "name": "paras",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "totalStats": 285,
+      "grade": "N",
+      "pulledAt": "2026-12-11T21:10:08.039Z"
+    },
     {
       "id": 973,
       "name": "flamigo",
@@ -116,18 +128,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-07T02:43:19.684Z"
-    },
-    {
-      "id": 723,
-      "name": "dartrix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
-      "types": [
-        "grass",
-        "flying"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-06T21:24:10.036Z"
     }
   ],
   "pokemon": {
@@ -406,10 +406,10 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-09-24T03:24:09.270Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T03:24:09.270Z",
-      "lastPulledAt": "2026-12-06T13:21:02.879Z"
+      "lastPulledAt": "2026-12-11T21:10:08.039Z"
     },
     "47": {
       "id": 47,
