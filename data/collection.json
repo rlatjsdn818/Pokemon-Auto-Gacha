@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-12-12T11:00:22.635Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-12-13T02:45:12.457Z",
   "lastPull": {
-    "id": 797,
-    "name": "celesteela",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png",
+    "id": 816,
+    "name": "sobble",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png",
     "types": [
-      "steel",
-      "flying"
+      "water"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-12T11:00:22.635Z"
+    "totalStats": 310,
+    "grade": "N",
+    "pulledAt": "2026-12-13T02:45:12.457Z"
   },
   "pulls": [
+    {
+      "id": 816,
+      "name": "sobble",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-13T02:45:12.457Z"
+    },
     {
       "id": 797,
       "name": "celesteela",
@@ -117,18 +127,6 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-12-08T01:53:53.515Z"
-    },
-    {
-      "id": 187,
-      "name": "hoppip",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png",
-      "types": [
-        "grass",
-        "flying"
-      ],
-      "totalStats": 250,
-      "grade": "N",
-      "pulledAt": "2026-12-07T12:09:25.145Z"
     }
   ],
   "pokemon": {
@@ -4015,6 +4013,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T01:42:12.906Z",
       "lastPulledAt": "2026-11-14T01:42:12.906Z"
+    },
+    "816": {
+      "id": 816,
+      "name": "sobble",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-13T02:45:12.457Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T02:45:12.457Z",
+      "lastPulledAt": "2026-12-13T02:45:12.457Z"
     },
     "818": {
       "id": 818,
