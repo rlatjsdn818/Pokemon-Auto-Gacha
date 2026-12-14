@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 395,
-  "updatedAt": "2026-12-13T16:41:35.271Z",
+  "totalPulls": 396,
+  "updatedAt": "2026-12-14T06:46:44.348Z",
   "lastPull": {
-    "id": 250,
-    "name": "ho-oh",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png",
+    "id": 495,
+    "name": "snivy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png",
     "types": [
-      "fire",
-      "flying"
+      "grass"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-13T16:41:35.271Z"
+    "totalStats": 308,
+    "grade": "N",
+    "pulledAt": "2026-12-14T06:46:44.348Z"
   },
   "pulls": [
+    {
+      "id": 495,
+      "name": "snivy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 308,
+      "grade": "N",
+      "pulledAt": "2026-12-14T06:46:44.348Z"
+    },
     {
       "id": 250,
       "name": "ho-oh",
@@ -118,17 +128,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-08T23:44:37.423Z"
-    },
-    {
-      "id": 9,
-      "name": "blastoise",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-08T12:34:15.291Z"
     }
   ],
   "pokemon": {
@@ -2524,10 +2523,10 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-11-25T00:51:02.124Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-25T00:51:02.124Z",
-      "lastPulledAt": "2026-11-25T00:51:02.124Z"
+      "lastPulledAt": "2026-12-14T06:46:44.348Z"
     },
     "497": {
       "id": 497,
