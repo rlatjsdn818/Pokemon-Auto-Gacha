@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 396,
-  "updatedAt": "2026-12-14T06:46:44.348Z",
+  "totalPulls": 397,
+  "updatedAt": "2026-12-15T02:50:01.965Z",
   "lastPull": {
-    "id": 495,
-    "name": "snivy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png",
+    "id": 46,
+    "name": "paras",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
     "types": [
+      "bug",
       "grass"
     ],
-    "totalStats": 308,
+    "totalStats": 285,
     "grade": "N",
-    "pulledAt": "2026-12-14T06:46:44.348Z"
+    "pulledAt": "2026-12-15T02:50:01.965Z"
   },
   "pulls": [
+    {
+      "id": 46,
+      "name": "paras",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "totalStats": 285,
+      "grade": "N",
+      "pulledAt": "2026-12-15T02:50:01.965Z"
+    },
     {
       "id": 495,
       "name": "snivy",
@@ -116,18 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-09T07:58:27.713Z"
-    },
-    {
-      "id": 970,
-      "name": "glimmora",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png",
-      "types": [
-        "rock",
-        "poison"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-08T23:44:37.423Z"
     }
   ],
   "pokemon": {
@@ -406,10 +407,10 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-09-24T03:24:09.270Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-09-24T03:24:09.270Z",
-      "lastPulledAt": "2026-12-11T21:10:08.039Z"
+      "lastPulledAt": "2026-12-15T02:50:01.965Z"
     },
     "47": {
       "id": 47,
