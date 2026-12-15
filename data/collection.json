@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-15T02:50:01.965Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-15T22:14:02.966Z",
   "lastPull": {
-    "id": 46,
-    "name": "paras",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
+    "id": 783,
+    "name": "hakamo-o",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png",
     "types": [
-      "bug",
-      "grass"
+      "dragon",
+      "fighting"
     ],
-    "totalStats": 285,
-    "grade": "N",
-    "pulledAt": "2026-12-15T02:50:01.965Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-15T22:14:02.966Z"
   },
   "pulls": [
+    {
+      "id": 783,
+      "name": "hakamo-o",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png",
+      "types": [
+        "dragon",
+        "fighting"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-15T22:14:02.966Z"
+    },
     {
       "id": 46,
       "name": "paras",
@@ -118,17 +130,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-09T23:05:44.269Z"
-    },
-    {
-      "id": 428,
-      "name": "lopunny",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/428.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-09T07:58:27.713Z"
     }
   ],
   "pokemon": {
@@ -3857,10 +3858,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-10-04T19:54:55.492Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T19:54:55.492Z",
-      "lastPulledAt": "2026-10-04T19:54:55.492Z"
+      "lastPulledAt": "2026-12-15T22:14:02.966Z"
     },
     "789": {
       "id": 789,
