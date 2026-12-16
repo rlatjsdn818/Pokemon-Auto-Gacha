@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 399,
-  "updatedAt": "2026-12-16T09:51:08.620Z",
+  "totalPulls": 400,
+  "updatedAt": "2026-12-16T19:43:08.851Z",
   "lastPull": {
-    "id": 838,
-    "name": "carkol",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
+    "id": 895,
+    "name": "regidrago",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
     "types": [
-      "rock",
-      "fire"
+      "dragon"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-16T09:51:08.620Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-16T19:43:08.851Z"
   },
   "pulls": [
+    {
+      "id": 895,
+      "name": "regidrago",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T19:43:08.851Z"
+    },
     {
       "id": 838,
       "name": "carkol",
@@ -120,17 +130,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-11T04:25:25.569Z"
-    },
-    {
-      "id": 942,
-      "name": "maschiff",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 340,
-      "grade": "N",
-      "pulledAt": "2026-12-10T11:13:24.615Z"
     }
   ],
   "pokemon": {
@@ -4436,6 +4435,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T15:56:18.813Z",
       "lastPulledAt": "2026-10-15T15:56:18.813Z"
+    },
+    "895": {
+      "id": 895,
+      "name": "regidrago",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T19:43:08.851Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T19:43:08.851Z",
+      "lastPulledAt": "2026-12-16T19:43:08.851Z"
     },
     "899": {
       "id": 899,
