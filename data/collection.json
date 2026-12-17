@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 404,
-  "updatedAt": "2026-12-17T19:01:38.697Z",
+  "totalPulls": 405,
+  "updatedAt": "2026-12-17T22:44:28.498Z",
   "lastPull": {
-    "id": 483,
-    "name": "dialga",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+    "id": 703,
+    "name": "carbink",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
     "types": [
-      "steel",
-      "dragon"
+      "rock",
+      "fairy"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-17T19:01:38.697Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T22:44:28.498Z"
   },
   "pulls": [
+    {
+      "id": 703,
+      "name": "carbink",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
+      "types": [
+        "rock",
+        "fairy"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T22:44:28.498Z"
+    },
     {
       "id": 483,
       "name": "dialga",
@@ -117,18 +129,6 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-12-14T06:46:44.348Z"
-    },
-    {
-      "id": 250,
-      "name": "ho-oh",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/250.png",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-13T16:41:35.271Z"
     }
   ],
   "pokemon": {
@@ -3530,6 +3530,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T20:14:19.860Z",
       "lastPulledAt": "2026-09-28T20:14:19.860Z"
+    },
+    "703": {
+      "id": 703,
+      "name": "carbink",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
+      "types": [
+        "rock",
+        "fairy"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T22:44:28.498Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T22:44:28.498Z",
+      "lastPulledAt": "2026-12-17T22:44:28.498Z"
     },
     "709": {
       "id": 709,
