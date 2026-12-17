@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 403,
-  "updatedAt": "2026-12-17T14:15:29.624Z",
+  "totalPulls": 404,
+  "updatedAt": "2026-12-17T19:01:38.697Z",
   "lastPull": {
-    "id": 368,
-    "name": "gorebyss",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
+    "id": 483,
+    "name": "dialga",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
     "types": [
-      "water"
+      "steel",
+      "dragon"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-17T14:15:29.624Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-17T19:01:38.697Z"
   },
   "pulls": [
+    {
+      "id": 483,
+      "name": "dialga",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-17T19:01:38.697Z"
+    },
     {
       "id": 368,
       "name": "gorebyss",
@@ -116,17 +129,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-13T16:41:35.271Z"
-    },
-    {
-      "id": 816,
-      "name": "sobble",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/816.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-13T02:45:12.457Z"
     }
   ],
   "pokemon": {
@@ -2510,6 +2512,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-25T23:42:37.906Z",
       "lastPulledAt": "2026-10-25T23:42:37.906Z"
+    },
+    "483": {
+      "id": 483,
+      "name": "dialga",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-17T19:01:38.697Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T19:01:38.697Z",
+      "lastPulledAt": "2026-12-17T19:01:38.697Z"
     },
     "484": {
       "id": 484,
