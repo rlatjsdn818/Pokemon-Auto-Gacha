@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-16T19:43:08.851Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-17T01:06:23.847Z",
   "lastPull": {
-    "id": 895,
-    "name": "regidrago",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
+    "id": 847,
+    "name": "barraskewda",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/847.png",
     "types": [
-      "dragon"
+      "water"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-16T19:43:08.851Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-17T01:06:23.847Z"
   },
   "pulls": [
+    {
+      "id": 847,
+      "name": "barraskewda",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/847.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-17T01:06:23.847Z"
+    },
     {
       "id": 895,
       "name": "regidrago",
@@ -118,18 +129,6 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-12-11T21:10:08.039Z"
-    },
-    {
-      "id": 973,
-      "name": "flamigo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/973.png",
-      "types": [
-        "flying",
-        "fighting"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-11T04:25:25.569Z"
     }
   ],
   "pokemon": {
@@ -4233,6 +4232,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T10:06:02.679Z",
       "lastPulledAt": "2026-11-09T08:42:06.165Z"
+    },
+    "847": {
+      "id": 847,
+      "name": "barraskewda",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/847.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-17T01:06:23.847Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T01:06:23.847Z",
+      "lastPulledAt": "2026-12-17T01:06:23.847Z"
     },
     "856": {
       "id": 856,
