@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-18T18:38:36.223Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-18T22:24:50.890Z",
   "lastPull": {
-    "id": 335,
-    "name": "zangoose",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+    "id": 975,
+    "name": "cetitan",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png",
     "types": [
-      "normal"
+      "ice"
     ],
-    "totalStats": 458,
-    "grade": "R",
-    "pulledAt": "2026-12-18T18:38:36.223Z"
+    "totalStats": 521,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T22:24:50.890Z"
   },
   "pulls": [
+    {
+      "id": 975,
+      "name": "cetitan",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 521,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T22:24:50.890Z"
+    },
     {
       "id": 335,
       "name": "zangoose",
@@ -116,17 +127,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-17T01:06:23.847Z"
-    },
-    {
-      "id": 895,
-      "name": "regidrago",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-16T19:43:08.851Z"
     }
   ],
   "pokemon": {
@@ -4981,10 +4981,10 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-10-23T17:01:15.630Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T17:01:15.630Z",
-      "lastPulledAt": "2026-10-23T17:01:15.630Z"
+      "lastPulledAt": "2026-12-18T22:24:50.890Z"
     },
     "984": {
       "id": 984,
