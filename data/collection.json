@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-18T01:48:11.338Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-18T07:17:50.268Z",
   "lastPull": {
-    "id": 797,
-    "name": "celesteela",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png",
+    "id": 645,
+    "name": "landorus-incarnate",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
     "types": [
-      "steel",
+      "ground",
       "flying"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-18T01:48:11.338Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-18T07:17:50.268Z"
   },
   "pulls": [
+    {
+      "id": 645,
+      "name": "landorus-incarnate",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-18T07:17:50.268Z"
+    },
     {
       "id": 797,
       "name": "celesteela",
@@ -118,18 +130,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-15T22:14:02.966Z"
-    },
-    {
-      "id": 46,
-      "name": "paras",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/46.png",
-      "types": [
-        "bug",
-        "grass"
-      ],
-      "totalStats": 285,
-      "grade": "N",
-      "pulledAt": "2026-12-15T02:50:01.965Z"
     }
   ],
   "pokemon": {
@@ -3265,10 +3265,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-09-16T12:10:29.088Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T12:10:29.088Z",
-      "lastPulledAt": "2026-09-16T12:10:29.088Z"
+      "lastPulledAt": "2026-12-18T07:17:50.268Z"
     },
     "648": {
       "id": 648,
