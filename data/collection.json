@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 405,
-  "updatedAt": "2026-12-17T22:44:28.498Z",
+  "totalPulls": 406,
+  "updatedAt": "2026-12-18T01:48:11.338Z",
   "lastPull": {
-    "id": 703,
-    "name": "carbink",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
+    "id": 797,
+    "name": "celesteela",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png",
     "types": [
-      "rock",
-      "fairy"
+      "steel",
+      "flying"
     ],
-    "totalStats": 500,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2026-12-17T22:44:28.498Z"
+    "pulledAt": "2026-12-18T01:48:11.338Z"
   },
   "pulls": [
+    {
+      "id": 797,
+      "name": "celesteela",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T01:48:11.338Z"
+    },
     {
       "id": 703,
       "name": "carbink",
@@ -118,17 +130,6 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-12-15T02:50:01.965Z"
-    },
-    {
-      "id": 495,
-      "name": "snivy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/495.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 308,
-      "grade": "N",
-      "pulledAt": "2026-12-14T06:46:44.348Z"
     }
   ],
   "pokemon": {
@@ -3966,10 +3967,10 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-10-21T20:40:12.430Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-21T20:40:12.430Z",
-      "lastPulledAt": "2026-12-12T11:00:22.635Z"
+      "lastPulledAt": "2026-12-18T01:48:11.338Z"
     },
     "801": {
       "id": 801,
