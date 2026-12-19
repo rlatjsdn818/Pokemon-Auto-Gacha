@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 414,
-  "updatedAt": "2026-12-19T17:20:23.990Z",
+  "totalPulls": 415,
+  "updatedAt": "2026-12-19T20:23:48.779Z",
   "lastPull": {
-    "id": 789,
-    "name": "cosmog",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
+    "id": 9,
+    "name": "blastoise",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
     "types": [
-      "psychic"
+      "water"
     ],
-    "totalStats": 200,
-    "grade": "N",
-    "pulledAt": "2026-12-19T17:20:23.990Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T20:23:48.779Z"
   },
   "pulls": [
+    {
+      "id": 9,
+      "name": "blastoise",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T20:23:48.779Z"
+    },
     {
       "id": 789,
       "name": "cosmog",
@@ -116,18 +127,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-18T01:48:11.338Z"
-    },
-    {
-      "id": 703,
-      "name": "carbink",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
-      "types": [
-        "rock",
-        "fairy"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T22:44:28.498Z"
     }
   ],
   "pokemon": {
@@ -188,10 +187,10 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-08T12:34:15.291Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-08T12:34:15.291Z",
-      "lastPulledAt": "2026-12-08T12:34:15.291Z"
+      "lastPulledAt": "2026-12-19T20:23:48.779Z"
     },
     "10": {
       "id": 10,
