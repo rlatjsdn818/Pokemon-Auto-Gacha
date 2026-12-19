@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-19T20:23:48.779Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-19T23:14:27.714Z",
   "lastPull": {
-    "id": 9,
-    "name": "blastoise",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+    "id": 455,
+    "name": "carnivine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
     "types": [
-      "water"
+      "grass"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T20:23:48.779Z"
+    "totalStats": 454,
+    "grade": "R",
+    "pulledAt": "2026-12-19T23:14:27.714Z"
   },
   "pulls": [
+    {
+      "id": 455,
+      "name": "carnivine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-19T23:14:27.714Z"
+    },
     {
       "id": 9,
       "name": "blastoise",
@@ -115,18 +126,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-18T07:17:50.268Z"
-    },
-    {
-      "id": 797,
-      "name": "celesteela",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/797.png",
-      "types": [
-        "steel",
-        "flying"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T01:48:11.338Z"
     }
   ],
   "pokemon": {
@@ -2450,6 +2449,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T18:51:22.051Z",
       "lastPulledAt": "2026-10-07T18:51:22.051Z"
+    },
+    "455": {
+      "id": 455,
+      "name": "carnivine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-19T23:14:27.714Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T23:14:27.714Z",
+      "lastPulledAt": "2026-12-19T23:14:27.714Z"
     },
     "456": {
       "id": 456,
