@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 413,
-  "updatedAt": "2026-12-19T12:48:03.519Z",
+  "totalPulls": 414,
+  "updatedAt": "2026-12-19T17:20:23.990Z",
   "lastPull": {
-    "id": 278,
-    "name": "wingull",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
+    "id": 789,
+    "name": "cosmog",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
     "types": [
-      "water",
-      "flying"
+      "psychic"
     ],
-    "totalStats": 270,
+    "totalStats": 200,
     "grade": "N",
-    "pulledAt": "2026-12-19T12:48:03.519Z"
+    "pulledAt": "2026-12-19T17:20:23.990Z"
   },
   "pulls": [
+    {
+      "id": 789,
+      "name": "cosmog",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 200,
+      "grade": "N",
+      "pulledAt": "2026-12-19T17:20:23.990Z"
+    },
     {
       "id": 278,
       "name": "wingull",
@@ -118,18 +128,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-17T22:44:28.498Z"
-    },
-    {
-      "id": 483,
-      "name": "dialga",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
-      "types": [
-        "steel",
-        "dragon"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-17T19:01:38.697Z"
     }
   ],
   "pokemon": {
@@ -3996,10 +3994,10 @@
       "totalStats": 200,
       "grade": "N",
       "pulledAt": "2026-10-24T19:44:28.316Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T19:44:28.316Z",
-      "lastPulledAt": "2026-10-24T19:44:28.316Z"
+      "lastPulledAt": "2026-12-19T17:20:23.990Z"
     },
     "795": {
       "id": 795,
