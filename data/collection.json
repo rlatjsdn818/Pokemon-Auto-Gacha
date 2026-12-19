@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-19T06:42:47.309Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-19T12:48:03.519Z",
   "lastPull": {
-    "id": 14,
-    "name": "kakuna",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png",
+    "id": 278,
+    "name": "wingull",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
     "types": [
-      "bug",
-      "poison"
+      "water",
+      "flying"
     ],
-    "totalStats": 205,
+    "totalStats": 270,
     "grade": "N",
-    "pulledAt": "2026-12-19T06:42:47.309Z"
+    "pulledAt": "2026-12-19T12:48:03.519Z"
   },
   "pulls": [
+    {
+      "id": 278,
+      "name": "wingull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-19T12:48:03.519Z"
+    },
     {
       "id": 14,
       "name": "kakuna",
@@ -118,17 +130,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-17T19:01:38.697Z"
-    },
-    {
-      "id": 368,
-      "name": "gorebyss",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-17T14:15:29.624Z"
     }
   ],
   "pokemon": {
@@ -1569,10 +1570,10 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-10-28T23:38:12.431Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-28T23:38:12.431Z",
-      "lastPulledAt": "2026-10-28T23:38:12.431Z"
+      "lastPulledAt": "2026-12-19T12:48:03.519Z"
     },
     "279": {
       "id": 279,
