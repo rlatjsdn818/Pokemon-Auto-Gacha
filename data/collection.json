@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 417,
-  "updatedAt": "2026-12-20T01:56:41.366Z",
+  "totalPulls": 418,
+  "updatedAt": "2026-12-20T07:27:21.904Z",
   "lastPull": {
-    "id": 143,
-    "name": "snorlax",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+    "id": 444,
+    "name": "gabite",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
     "types": [
-      "normal"
+      "dragon",
+      "ground"
     ],
-    "totalStats": 540,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T01:56:41.366Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-20T07:27:21.904Z"
   },
   "pulls": [
+    {
+      "id": 444,
+      "name": "gabite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-20T07:27:21.904Z"
+    },
     {
       "id": 143,
       "name": "snorlax",
@@ -114,17 +127,6 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-12-18T18:38:36.223Z"
-    },
-    {
-      "id": 754,
-      "name": "lurantis",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/754.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-18T13:58:20.060Z"
     }
   ],
   "pokemon": {
@@ -2369,6 +2371,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:52:06.360Z",
       "lastPulledAt": "2026-12-05T17:45:01.523Z"
+    },
+    "444": {
+      "id": 444,
+      "name": "gabite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-20T07:27:21.904Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T07:27:21.904Z",
+      "lastPulledAt": "2026-12-20T07:27:21.904Z"
     },
     "445": {
       "id": 445,
