@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 419,
-  "updatedAt": "2026-12-20T13:37:32.403Z",
+  "totalPulls": 420,
+  "updatedAt": "2026-12-20T17:54:58.734Z",
   "lastPull": {
-    "id": 649,
-    "name": "genesect",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
+    "id": 812,
+    "name": "rillaboom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png",
     "types": [
-      "bug",
-      "steel"
+      "grass"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-20T13:37:32.403Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T17:54:58.734Z"
   },
   "pulls": [
+    {
+      "id": 812,
+      "name": "rillaboom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T17:54:58.734Z"
+    },
     {
       "id": 649,
       "name": "genesect",
@@ -117,17 +127,6 @@
       "totalStats": 323,
       "grade": "N",
       "pulledAt": "2026-12-19T01:27:59.836Z"
-    },
-    {
-      "id": 975,
-      "name": "cetitan",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 521,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T22:24:50.890Z"
     }
   ],
   "pokemon": {
@@ -4166,10 +4165,10 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-09-20T21:52:44.106Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T21:52:44.106Z",
-      "lastPulledAt": "2026-09-20T21:52:44.106Z"
+      "lastPulledAt": "2026-12-20T17:54:58.734Z"
     },
     "814": {
       "id": 814,
