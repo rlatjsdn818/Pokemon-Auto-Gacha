@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-19T23:14:27.714Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-20T01:56:41.366Z",
   "lastPull": {
-    "id": 455,
-    "name": "carnivine",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
+    "id": 143,
+    "name": "snorlax",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
     "types": [
-      "grass"
+      "normal"
     ],
-    "totalStats": 454,
-    "grade": "R",
-    "pulledAt": "2026-12-19T23:14:27.714Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T01:56:41.366Z"
   },
   "pulls": [
+    {
+      "id": 143,
+      "name": "snorlax",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T01:56:41.366Z"
+    },
     {
       "id": 455,
       "name": "carnivine",
@@ -114,18 +125,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-18T13:58:20.060Z"
-    },
-    {
-      "id": 645,
-      "name": "landorus-incarnate",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/645.png",
-      "types": [
-        "ground",
-        "flying"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-18T07:17:50.268Z"
     }
   ],
   "pokemon": {
@@ -835,10 +834,10 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-09-23T18:35:13.835Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T18:35:13.835Z",
-      "lastPulledAt": "2026-09-23T18:35:13.835Z"
+      "lastPulledAt": "2026-12-20T01:56:41.366Z"
     },
     "146": {
       "id": 146,
