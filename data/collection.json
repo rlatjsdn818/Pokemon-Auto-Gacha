@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 418,
-  "updatedAt": "2026-12-20T07:27:21.904Z",
+  "totalPulls": 419,
+  "updatedAt": "2026-12-20T13:37:32.403Z",
   "lastPull": {
-    "id": 444,
-    "name": "gabite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+    "id": 649,
+    "name": "genesect",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
     "types": [
-      "dragon",
-      "ground"
+      "bug",
+      "steel"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-20T07:27:21.904Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-20T13:37:32.403Z"
   },
   "pulls": [
+    {
+      "id": 649,
+      "name": "genesect",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-20T13:37:32.403Z"
+    },
     {
       "id": 444,
       "name": "gabite",
@@ -116,17 +128,6 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-12-18T22:24:50.890Z"
-    },
-    {
-      "id": 335,
-      "name": "zangoose",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 458,
-      "grade": "R",
-      "pulledAt": "2026-12-18T18:38:36.223Z"
     }
   ],
   "pokemon": {
@@ -3359,6 +3360,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T21:17:26.786Z",
       "lastPulledAt": "2026-11-22T21:17:26.786Z"
+    },
+    "649": {
+      "id": 649,
+      "name": "genesect",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-20T13:37:32.403Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T13:37:32.403Z",
+      "lastPulledAt": "2026-12-20T13:37:32.403Z"
     },
     "650": {
       "id": 650,
