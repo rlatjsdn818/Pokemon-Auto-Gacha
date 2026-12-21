@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2026-12-21T13:11:46.410Z",
+  "totalPulls": 425,
+  "updatedAt": "2026-12-21T21:40:46.470Z",
   "lastPull": {
-    "id": 401,
-    "name": "kricketot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
+    "id": 283,
+    "name": "surskit",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png",
     "types": [
-      "bug"
+      "bug",
+      "water"
     ],
-    "totalStats": 194,
+    "totalStats": 269,
     "grade": "N",
-    "pulledAt": "2026-12-21T13:11:46.410Z"
+    "pulledAt": "2026-12-21T21:40:46.470Z"
   },
   "pulls": [
+    {
+      "id": 283,
+      "name": "surskit",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png",
+      "types": [
+        "bug",
+        "water"
+      ],
+      "totalStats": 269,
+      "grade": "N",
+      "pulledAt": "2026-12-21T21:40:46.470Z"
+    },
     {
       "id": 401,
       "name": "kricketot",
@@ -115,17 +128,6 @@
       "totalStats": 454,
       "grade": "R",
       "pulledAt": "2026-12-19T23:14:27.714Z"
-    },
-    {
-      "id": 9,
-      "name": "blastoise",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T20:23:48.779Z"
     }
   ],
   "pokemon": {
@@ -1602,6 +1604,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T05:03:31.354Z",
       "lastPulledAt": "2026-10-18T05:03:31.354Z"
+    },
+    "283": {
+      "id": 283,
+      "name": "surskit",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png",
+      "types": [
+        "bug",
+        "water"
+      ],
+      "totalStats": 269,
+      "grade": "N",
+      "pulledAt": "2026-12-21T21:40:46.470Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T21:40:46.470Z",
+      "lastPulledAt": "2026-12-21T21:40:46.470Z"
     },
     "284": {
       "id": 284,
