@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 423,
-  "updatedAt": "2026-12-21T05:19:04.127Z",
+  "totalPulls": 424,
+  "updatedAt": "2026-12-21T13:11:46.410Z",
   "lastPull": {
-    "id": 854,
-    "name": "sinistea",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/854.png",
+    "id": 401,
+    "name": "kricketot",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
     "types": [
-      "ghost"
+      "bug"
     ],
-    "totalStats": 308,
+    "totalStats": 194,
     "grade": "N",
-    "pulledAt": "2026-12-21T05:19:04.127Z"
+    "pulledAt": "2026-12-21T13:11:46.410Z"
   },
   "pulls": [
+    {
+      "id": 401,
+      "name": "kricketot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 194,
+      "grade": "N",
+      "pulledAt": "2026-12-21T13:11:46.410Z"
+    },
     {
       "id": 854,
       "name": "sinistea",
@@ -115,17 +126,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-19T20:23:48.779Z"
-    },
-    {
-      "id": 789,
-      "name": "cosmog",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 200,
-      "grade": "N",
-      "pulledAt": "2026-12-19T17:20:23.990Z"
     }
   ],
   "pokemon": {
@@ -2171,6 +2171,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T23:14:10.511Z",
       "lastPulledAt": "2026-10-02T23:14:10.511Z"
+    },
+    "401": {
+      "id": 401,
+      "name": "kricketot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 194,
+      "grade": "N",
+      "pulledAt": "2026-12-21T13:11:46.410Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T13:11:46.410Z",
+      "lastPulledAt": "2026-12-21T13:11:46.410Z"
     },
     "402": {
       "id": 402,
