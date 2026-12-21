@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2026-12-21T00:01:12.114Z",
+  "totalPulls": 423,
+  "updatedAt": "2026-12-21T05:19:04.127Z",
   "lastPull": {
-    "id": 76,
-    "name": "golem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "id": 854,
+    "name": "sinistea",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/854.png",
     "types": [
-      "rock",
-      "ground"
+      "ghost"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-21T00:01:12.114Z"
+    "totalStats": 308,
+    "grade": "N",
+    "pulledAt": "2026-12-21T05:19:04.127Z"
   },
   "pulls": [
+    {
+      "id": 854,
+      "name": "sinistea",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/854.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 308,
+      "grade": "N",
+      "pulledAt": "2026-12-21T05:19:04.127Z"
+    },
     {
       "id": 76,
       "name": "golem",
@@ -116,18 +126,6 @@
       "totalStats": 200,
       "grade": "N",
       "pulledAt": "2026-12-19T17:20:23.990Z"
-    },
-    {
-      "id": 278,
-      "name": "wingull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 270,
-      "grade": "N",
-      "pulledAt": "2026-12-19T12:48:03.519Z"
     }
   ],
   "pokemon": {
@@ -4447,6 +4445,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T01:06:23.847Z",
       "lastPulledAt": "2026-12-17T01:06:23.847Z"
+    },
+    "854": {
+      "id": 854,
+      "name": "sinistea",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/854.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 308,
+      "grade": "N",
+      "pulledAt": "2026-12-21T05:19:04.127Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T05:19:04.127Z",
+      "lastPulledAt": "2026-12-21T05:19:04.127Z"
     },
     "856": {
       "id": 856,
