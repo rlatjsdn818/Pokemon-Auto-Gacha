@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 428,
-  "updatedAt": "2026-12-22T17:16:06.212Z",
+  "totalPulls": 429,
+  "updatedAt": "2026-12-22T22:00:55.459Z",
   "lastPull": {
-    "id": 666,
-    "name": "vivillon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png",
+    "id": 297,
+    "name": "hariyama",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
     "types": [
-      "bug",
-      "flying"
+      "fighting"
     ],
-    "totalStats": 411,
+    "totalStats": 474,
     "grade": "R",
-    "pulledAt": "2026-12-22T17:16:06.212Z"
+    "pulledAt": "2026-12-22T22:00:55.459Z"
   },
   "pulls": [
+    {
+      "id": 297,
+      "name": "hariyama",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 474,
+      "grade": "R",
+      "pulledAt": "2026-12-22T22:00:55.459Z"
+    },
     {
       "id": 666,
       "name": "vivillon",
@@ -118,18 +128,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-20T17:54:58.734Z"
-    },
-    {
-      "id": 649,
-      "name": "genesect",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/649.png",
-      "types": [
-        "bug",
-        "steel"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-20T13:37:32.403Z"
     }
   ],
   "pokemon": {
@@ -1694,10 +1692,10 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-10-22T06:48:06.551Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T06:48:06.551Z",
-      "lastPulledAt": "2026-10-22T06:48:06.551Z"
+      "lastPulledAt": "2026-12-22T22:00:55.459Z"
     },
     "300": {
       "id": 300,
