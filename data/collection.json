@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 426,
-  "updatedAt": "2026-12-22T02:52:33.066Z",
+  "totalPulls": 427,
+  "updatedAt": "2026-12-22T09:40:45.043Z",
   "lastPull": {
-    "id": 986,
-    "name": "brute-bonnet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png",
+    "id": 475,
+    "name": "gallade",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
     "types": [
-      "grass",
-      "dark"
+      "psychic",
+      "fighting"
     ],
-    "totalStats": 570,
+    "totalStats": 518,
     "grade": "SR",
-    "pulledAt": "2026-12-22T02:52:33.066Z"
+    "pulledAt": "2026-12-22T09:40:45.043Z"
   },
   "pulls": [
+    {
+      "id": 475,
+      "name": "gallade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+      "types": [
+        "psychic",
+        "fighting"
+      ],
+      "totalStats": 518,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T09:40:45.043Z"
+    },
     {
       "id": 986,
       "name": "brute-bonnet",
@@ -118,17 +130,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-20T07:27:21.904Z"
-    },
-    {
-      "id": 143,
-      "name": "snorlax",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/143.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T01:56:41.366Z"
     }
   ],
   "pokemon": {
@@ -2606,6 +2607,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-13T18:20:20.522Z",
       "lastPulledAt": "2026-10-24T21:55:22.127Z"
+    },
+    "475": {
+      "id": 475,
+      "name": "gallade",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
+      "types": [
+        "psychic",
+        "fighting"
+      ],
+      "totalStats": 518,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T09:40:45.043Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T09:40:45.043Z",
+      "lastPulledAt": "2026-12-22T09:40:45.043Z"
     },
     "477": {
       "id": 477,
