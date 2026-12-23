@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 431,
-  "updatedAt": "2026-12-23T08:42:48.943Z",
+  "totalPulls": 432,
+  "updatedAt": "2026-12-23T16:00:05.006Z",
   "lastPull": {
-    "id": 32,
-    "name": "nidoran-m",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+    "id": 297,
+    "name": "hariyama",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
     "types": [
-      "poison"
+      "fighting"
     ],
-    "totalStats": 273,
-    "grade": "N",
-    "pulledAt": "2026-12-23T08:42:48.943Z"
+    "totalStats": 474,
+    "grade": "R",
+    "pulledAt": "2026-12-23T16:00:05.006Z"
   },
   "pulls": [
+    {
+      "id": 297,
+      "name": "hariyama",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 474,
+      "grade": "R",
+      "pulledAt": "2026-12-23T16:00:05.006Z"
+    },
     {
       "id": 32,
       "name": "nidoran-m",
@@ -116,18 +127,6 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-12-21T05:19:04.127Z"
-    },
-    {
-      "id": 76,
-      "name": "golem",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
-      "types": [
-        "rock",
-        "ground"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-21T00:01:12.114Z"
     }
   ],
   "pokemon": {
@@ -1707,10 +1706,10 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-10-22T06:48:06.551Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T06:48:06.551Z",
-      "lastPulledAt": "2026-12-22T22:00:55.459Z"
+      "lastPulledAt": "2026-12-23T16:00:05.006Z"
     },
     "300": {
       "id": 300,
