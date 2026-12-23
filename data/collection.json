@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 429,
-  "updatedAt": "2026-12-22T22:00:55.459Z",
+  "totalPulls": 430,
+  "updatedAt": "2026-12-23T02:09:06.598Z",
   "lastPull": {
-    "id": 297,
-    "name": "hariyama",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
+    "id": 843,
+    "name": "silicobra",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png",
     "types": [
-      "fighting"
+      "ground"
     ],
-    "totalStats": 474,
-    "grade": "R",
-    "pulledAt": "2026-12-22T22:00:55.459Z"
+    "totalStats": 315,
+    "grade": "N",
+    "pulledAt": "2026-12-23T02:09:06.598Z"
   },
   "pulls": [
+    {
+      "id": 843,
+      "name": "silicobra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-23T02:09:06.598Z"
+    },
     {
       "id": 297,
       "name": "hariyama",
@@ -117,17 +128,6 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-12-20T20:54:03.375Z"
-    },
-    {
-      "id": 812,
-      "name": "rillaboom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/812.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T17:54:58.734Z"
     }
   ],
   "pokemon": {
@@ -4479,6 +4479,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-31T20:58:41.715Z",
       "lastPulledAt": "2026-10-31T20:58:41.715Z"
+    },
+    "843": {
+      "id": 843,
+      "name": "silicobra",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-23T02:09:06.598Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T02:09:06.598Z",
+      "lastPulledAt": "2026-12-23T02:09:06.598Z"
     },
     "845": {
       "id": 845,
