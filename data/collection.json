@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-23T02:09:06.598Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-23T08:42:48.943Z",
   "lastPull": {
-    "id": 843,
-    "name": "silicobra",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png",
+    "id": 32,
+    "name": "nidoran-m",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
     "types": [
-      "ground"
+      "poison"
     ],
-    "totalStats": 315,
+    "totalStats": 273,
     "grade": "N",
-    "pulledAt": "2026-12-23T02:09:06.598Z"
+    "pulledAt": "2026-12-23T08:42:48.943Z"
   },
   "pulls": [
+    {
+      "id": 32,
+      "name": "nidoran-m",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 273,
+      "grade": "N",
+      "pulledAt": "2026-12-23T08:42:48.943Z"
+    },
     {
       "id": 843,
       "name": "silicobra",
@@ -117,17 +128,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-21T00:01:12.114Z"
-    },
-    {
-      "id": 600,
-      "name": "klang",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/600.png",
-      "types": [
-        "steel"
-      ],
-      "totalStats": 440,
-      "grade": "R",
-      "pulledAt": "2026-12-20T20:54:03.375Z"
     }
   ],
   "pokemon": {
@@ -332,6 +332,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T18:34:30.117Z",
       "lastPulledAt": "2026-11-08T18:34:30.117Z"
+    },
+    "32": {
+      "id": 32,
+      "name": "nidoran-m",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/32.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 273,
+      "grade": "N",
+      "pulledAt": "2026-12-23T08:42:48.943Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T08:42:48.943Z",
+      "lastPulledAt": "2026-12-23T08:42:48.943Z"
     },
     "33": {
       "id": 33,
