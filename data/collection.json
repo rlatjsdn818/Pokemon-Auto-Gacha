@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 435,
-  "updatedAt": "2026-12-24T07:35:21.904Z",
+  "totalPulls": 436,
+  "updatedAt": "2026-12-24T15:04:26.393Z",
   "lastPull": {
-    "id": 284,
-    "name": "masquerain",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png",
+    "id": 1016,
+    "name": "fezandipiti",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
     "types": [
-      "bug",
-      "flying"
+      "poison",
+      "fairy"
     ],
-    "totalStats": 454,
-    "grade": "R",
-    "pulledAt": "2026-12-24T07:35:21.904Z"
+    "totalStats": 555,
+    "grade": "SR",
+    "pulledAt": "2026-12-24T15:04:26.393Z"
   },
   "pulls": [
+    {
+      "id": 1016,
+      "name": "fezandipiti",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
+      "types": [
+        "poison",
+        "fairy"
+      ],
+      "totalStats": 555,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T15:04:26.393Z"
+    },
     {
       "id": 284,
       "name": "masquerain",
@@ -118,18 +130,6 @@
       "totalStats": 518,
       "grade": "SR",
       "pulledAt": "2026-12-22T09:40:45.043Z"
-    },
-    {
-      "id": 986,
-      "name": "brute-bonnet",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png",
-      "types": [
-        "grass",
-        "dark"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T02:52:33.066Z"
     }
   ],
   "pokemon": {
@@ -5440,10 +5440,10 @@
       "totalStats": 555,
       "grade": "SR",
       "pulledAt": "2026-10-11T01:13:22.786Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T01:13:22.786Z",
-      "lastPulledAt": "2026-10-30T12:43:59.511Z"
+      "lastPulledAt": "2026-12-24T15:04:26.393Z"
     },
     "1017": {
       "id": 1017,
