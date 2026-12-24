@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 434,
-  "updatedAt": "2026-12-24T01:22:46.562Z",
+  "totalPulls": 435,
+  "updatedAt": "2026-12-24T07:35:21.904Z",
   "lastPull": {
-    "id": 783,
-    "name": "hakamo-o",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png",
+    "id": 284,
+    "name": "masquerain",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png",
     "types": [
-      "dragon",
-      "fighting"
+      "bug",
+      "flying"
     ],
-    "totalStats": 420,
+    "totalStats": 454,
     "grade": "R",
-    "pulledAt": "2026-12-24T01:22:46.562Z"
+    "pulledAt": "2026-12-24T07:35:21.904Z"
   },
   "pulls": [
+    {
+      "id": 284,
+      "name": "masquerain",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-24T07:35:21.904Z"
+    },
     {
       "id": 783,
       "name": "hakamo-o",
@@ -118,18 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-22T02:52:33.066Z"
-    },
-    {
-      "id": 283,
-      "name": "surskit",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/283.png",
-      "types": [
-        "bug",
-        "water"
-      ],
-      "totalStats": 269,
-      "grade": "N",
-      "pulledAt": "2026-12-21T21:40:46.470Z"
     }
   ],
   "pokemon": {
@@ -1649,10 +1649,10 @@
       "totalStats": 454,
       "grade": "R",
       "pulledAt": "2026-11-28T18:35:01.364Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-28T18:35:01.364Z",
-      "lastPulledAt": "2026-11-28T18:35:01.364Z"
+      "lastPulledAt": "2026-12-24T07:35:21.904Z"
     },
     "285": {
       "id": 285,
