@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 436,
-  "updatedAt": "2026-12-24T15:04:26.393Z",
+  "totalPulls": 437,
+  "updatedAt": "2026-12-24T20:34:20.299Z",
   "lastPull": {
-    "id": 1016,
-    "name": "fezandipiti",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
+    "id": 904,
+    "name": "overqwil",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
     "types": [
-      "poison",
-      "fairy"
+      "dark",
+      "poison"
     ],
-    "totalStats": 555,
+    "totalStats": 510,
     "grade": "SR",
-    "pulledAt": "2026-12-24T15:04:26.393Z"
+    "pulledAt": "2026-12-24T20:34:20.299Z"
   },
   "pulls": [
+    {
+      "id": 904,
+      "name": "overqwil",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
+      "types": [
+        "dark",
+        "poison"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T20:34:20.299Z"
+    },
     {
       "id": 1016,
       "name": "fezandipiti",
@@ -118,18 +130,6 @@
       "totalStats": 411,
       "grade": "R",
       "pulledAt": "2026-12-22T17:16:06.212Z"
-    },
-    {
-      "id": 475,
-      "name": "gallade",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/475.png",
-      "types": [
-        "psychic",
-        "fighting"
-      ],
-      "totalStats": 518,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T09:40:45.043Z"
     }
   ],
   "pokemon": {
@@ -4806,6 +4806,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T22:39:20.137Z",
       "lastPulledAt": "2026-10-15T22:39:20.137Z"
+    },
+    "904": {
+      "id": 904,
+      "name": "overqwil",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
+      "types": [
+        "dark",
+        "poison"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T20:34:20.299Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T20:34:20.299Z",
+      "lastPulledAt": "2026-12-24T20:34:20.299Z"
     },
     "907": {
       "id": 907,
