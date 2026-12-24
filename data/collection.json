@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 433,
-  "updatedAt": "2026-12-23T21:07:51.099Z",
+  "totalPulls": 434,
+  "updatedAt": "2026-12-24T01:22:46.562Z",
   "lastPull": {
-    "id": 940,
-    "name": "wattrel",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/940.png",
+    "id": 783,
+    "name": "hakamo-o",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png",
     "types": [
-      "electric",
-      "flying"
+      "dragon",
+      "fighting"
     ],
-    "totalStats": 280,
-    "grade": "N",
-    "pulledAt": "2026-12-23T21:07:51.099Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-12-24T01:22:46.562Z"
   },
   "pulls": [
+    {
+      "id": 783,
+      "name": "hakamo-o",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/783.png",
+      "types": [
+        "dragon",
+        "fighting"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-24T01:22:46.562Z"
+    },
     {
       "id": 940,
       "name": "wattrel",
@@ -118,17 +130,6 @@
       "totalStats": 269,
       "grade": "N",
       "pulledAt": "2026-12-21T21:40:46.470Z"
-    },
-    {
-      "id": 401,
-      "name": "kricketot",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 194,
-      "grade": "N",
-      "pulledAt": "2026-12-21T13:11:46.410Z"
     }
   ],
   "pokemon": {
@@ -4136,10 +4137,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-10-04T19:54:55.492Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T19:54:55.492Z",
-      "lastPulledAt": "2026-12-15T22:14:02.966Z"
+      "lastPulledAt": "2026-12-24T01:22:46.562Z"
     },
     "789": {
       "id": 789,
