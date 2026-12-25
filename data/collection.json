@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-24T20:34:20.299Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-25T00:38:26.509Z",
   "lastPull": {
-    "id": 904,
-    "name": "overqwil",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
+    "id": 592,
+    "name": "frillish-male",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
     "types": [
-      "dark",
-      "poison"
+      "water",
+      "ghost"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T20:34:20.299Z"
+    "totalStats": 335,
+    "grade": "N",
+    "pulledAt": "2026-12-25T00:38:26.509Z"
   },
   "pulls": [
+    {
+      "id": 592,
+      "name": "frillish-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-25T00:38:26.509Z"
+    },
     {
       "id": 904,
       "name": "overqwil",
@@ -118,18 +130,6 @@
       "totalStats": 474,
       "grade": "R",
       "pulledAt": "2026-12-22T22:00:55.459Z"
-    },
-    {
-      "id": 666,
-      "name": "vivillon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 411,
-      "grade": "R",
-      "pulledAt": "2026-12-22T17:16:06.212Z"
     }
   ],
   "pokemon": {
@@ -3206,6 +3206,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-12T08:02:27.799Z",
       "lastPulledAt": "2026-10-12T08:02:27.799Z"
+    },
+    "592": {
+      "id": 592,
+      "name": "frillish-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-25T00:38:26.509Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T00:38:26.509Z",
+      "lastPulledAt": "2026-12-25T00:38:26.509Z"
     },
     "595": {
       "id": 595,
