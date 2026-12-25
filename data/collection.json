@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 438,
-  "updatedAt": "2026-12-25T00:38:26.509Z",
+  "totalPulls": 439,
+  "updatedAt": "2026-12-25T06:55:22.585Z",
   "lastPull": {
-    "id": 592,
-    "name": "frillish-male",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
+    "id": 838,
+    "name": "carkol",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
     "types": [
-      "water",
-      "ghost"
+      "rock",
+      "fire"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-25T00:38:26.509Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-25T06:55:22.585Z"
   },
   "pulls": [
+    {
+      "id": 838,
+      "name": "carkol",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
+      "types": [
+        "rock",
+        "fire"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-25T06:55:22.585Z"
+    },
     {
       "id": 592,
       "name": "frillish-male",
@@ -119,17 +131,6 @@
       "totalStats": 315,
       "grade": "N",
       "pulledAt": "2026-12-23T02:09:06.598Z"
-    },
-    {
-      "id": 297,
-      "name": "hariyama",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/297.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 474,
-      "grade": "R",
-      "pulledAt": "2026-12-22T22:00:55.459Z"
     }
   ],
   "pokemon": {
@@ -4492,10 +4493,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-16T09:51:08.620Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-16T09:51:08.620Z",
-      "lastPulledAt": "2026-12-16T09:51:08.620Z"
+      "lastPulledAt": "2026-12-25T06:55:22.585Z"
     },
     "841": {
       "id": 841,
