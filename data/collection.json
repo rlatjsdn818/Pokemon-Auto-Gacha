@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 439,
-  "updatedAt": "2026-12-25T06:55:22.585Z",
+  "totalPulls": 440,
+  "updatedAt": "2026-12-25T14:24:56.340Z",
   "lastPull": {
-    "id": 838,
-    "name": "carkol",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
+    "id": 948,
+    "name": "toedscool",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
     "types": [
-      "rock",
-      "fire"
+      "ground",
+      "grass"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-25T06:55:22.585Z"
+    "totalStats": 335,
+    "grade": "N",
+    "pulledAt": "2026-12-25T14:24:56.340Z"
   },
   "pulls": [
+    {
+      "id": 948,
+      "name": "toedscool",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
+      "types": [
+        "ground",
+        "grass"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-25T14:24:56.340Z"
+    },
     {
       "id": 838,
       "name": "carkol",
@@ -120,17 +132,6 @@
       "totalStats": 273,
       "grade": "N",
       "pulledAt": "2026-12-23T08:42:48.943Z"
-    },
-    {
-      "id": 843,
-      "name": "silicobra",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/843.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 315,
-      "grade": "N",
-      "pulledAt": "2026-12-23T02:09:06.598Z"
     }
   ],
   "pokemon": {
@@ -5126,10 +5127,10 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-10-09T14:37:12.920Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T14:37:12.920Z",
-      "lastPulledAt": "2026-10-09T14:37:12.920Z"
+      "lastPulledAt": "2026-12-25T14:24:56.340Z"
     },
     "950": {
       "id": 950,
