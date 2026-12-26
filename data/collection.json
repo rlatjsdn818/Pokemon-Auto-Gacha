@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 444,
-  "updatedAt": "2026-12-26T10:25:19.278Z",
+  "totalPulls": 445,
+  "updatedAt": "2026-12-26T16:31:50.153Z",
   "lastPull": {
-    "id": 725,
-    "name": "litten",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png",
+    "id": 651,
+    "name": "quilladin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/651.png",
     "types": [
-      "fire"
+      "grass"
     ],
-    "totalStats": 320,
-    "grade": "N",
-    "pulledAt": "2026-12-26T10:25:19.278Z"
+    "totalStats": 405,
+    "grade": "R",
+    "pulledAt": "2026-12-26T16:31:50.153Z"
   },
   "pulls": [
+    {
+      "id": 651,
+      "name": "quilladin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/651.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 405,
+      "grade": "R",
+      "pulledAt": "2026-12-26T16:31:50.153Z"
+    },
     {
       "id": 725,
       "name": "litten",
@@ -118,18 +129,6 @@
       "totalStats": 555,
       "grade": "SR",
       "pulledAt": "2026-12-24T15:04:26.393Z"
-    },
-    {
-      "id": 284,
-      "name": "masquerain",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/284.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 454,
-      "grade": "R",
-      "pulledAt": "2026-12-24T07:35:21.904Z"
     }
   ],
   "pokemon": {
@@ -3528,10 +3527,10 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-10-02T19:39:08.660Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T19:39:08.660Z",
-      "lastPulledAt": "2026-10-30T22:22:43.653Z"
+      "lastPulledAt": "2026-12-26T16:31:50.153Z"
     },
     "653": {
       "id": 653,
