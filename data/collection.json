@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 446,
-  "updatedAt": "2026-12-26T20:21:05.519Z",
+  "totalPulls": 447,
+  "updatedAt": "2026-12-26T23:50:20.500Z",
   "lastPull": {
-    "id": 824,
-    "name": "blipbug",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/824.png",
+    "id": 241,
+    "name": "miltank",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png",
     "types": [
-      "bug"
+      "normal"
     ],
-    "totalStats": 180,
-    "grade": "N",
-    "pulledAt": "2026-12-26T20:21:05.519Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-26T23:50:20.500Z"
   },
   "pulls": [
+    {
+      "id": 241,
+      "name": "miltank",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-26T23:50:20.500Z"
+    },
     {
       "id": 824,
       "name": "blipbug",
@@ -116,18 +127,6 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-12-25T00:38:26.509Z"
-    },
-    {
-      "id": 904,
-      "name": "overqwil",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/904.png",
-      "types": [
-        "dark",
-        "poison"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T20:34:20.299Z"
     }
   ],
   "pokemon": {
@@ -1386,6 +1385,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T20:02:45.090Z",
       "lastPulledAt": "2026-10-31T07:31:19.044Z"
+    },
+    "241": {
+      "id": 241,
+      "name": "miltank",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-26T23:50:20.500Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T23:50:20.500Z",
+      "lastPulledAt": "2026-12-26T23:50:20.500Z"
     },
     "242": {
       "id": 242,
