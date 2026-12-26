@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 445,
-  "updatedAt": "2026-12-26T16:31:50.153Z",
+  "totalPulls": 446,
+  "updatedAt": "2026-12-26T20:21:05.519Z",
   "lastPull": {
-    "id": 651,
-    "name": "quilladin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/651.png",
+    "id": 824,
+    "name": "blipbug",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/824.png",
     "types": [
-      "grass"
+      "bug"
     ],
-    "totalStats": 405,
-    "grade": "R",
-    "pulledAt": "2026-12-26T16:31:50.153Z"
+    "totalStats": 180,
+    "grade": "N",
+    "pulledAt": "2026-12-26T20:21:05.519Z"
   },
   "pulls": [
+    {
+      "id": 824,
+      "name": "blipbug",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/824.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 180,
+      "grade": "N",
+      "pulledAt": "2026-12-26T20:21:05.519Z"
+    },
     {
       "id": 651,
       "name": "quilladin",
@@ -117,18 +128,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-24T20:34:20.299Z"
-    },
-    {
-      "id": 1016,
-      "name": "fezandipiti",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
-      "types": [
-        "poison",
-        "fairy"
-      ],
-      "totalStats": 555,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T15:04:26.393Z"
     }
   ],
   "pokemon": {
@@ -4443,10 +4442,10 @@
       "totalStats": 180,
       "grade": "N",
       "pulledAt": "2026-10-08T02:47:17.757Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T02:47:17.757Z",
-      "lastPulledAt": "2026-10-08T02:47:17.757Z"
+      "lastPulledAt": "2026-12-26T20:21:05.519Z"
     },
     "825": {
       "id": 825,
