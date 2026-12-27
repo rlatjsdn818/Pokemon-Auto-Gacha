@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-27T10:34:43.083Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-27T17:04:19.786Z",
   "lastPull": {
-    "id": 845,
-    "name": "cramorant",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
+    "id": 191,
+    "name": "sunkern",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
     "types": [
-      "flying",
-      "water"
+      "grass"
     ],
-    "totalStats": 475,
-    "grade": "R",
-    "pulledAt": "2026-12-27T10:34:43.083Z"
+    "totalStats": 180,
+    "grade": "N",
+    "pulledAt": "2026-12-27T17:04:19.786Z"
   },
   "pulls": [
+    {
+      "id": 191,
+      "name": "sunkern",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 180,
+      "grade": "N",
+      "pulledAt": "2026-12-27T17:04:19.786Z"
+    },
     {
       "id": 845,
       "name": "cramorant",
@@ -116,18 +126,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-25T19:58:11.082Z"
-    },
-    {
-      "id": 948,
-      "name": "toedscool",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
-      "types": [
-        "ground",
-        "grass"
-      ],
-      "totalStats": 335,
-      "grade": "N",
-      "pulledAt": "2026-12-25T14:24:56.340Z"
     }
   ],
   "pokemon": {
@@ -1133,10 +1131,10 @@
       "totalStats": 180,
       "grade": "N",
       "pulledAt": "2026-10-29T15:49:29.846Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T15:49:29.846Z",
-      "lastPulledAt": "2026-10-29T15:49:29.846Z"
+      "lastPulledAt": "2026-12-27T17:04:19.786Z"
     },
     "196": {
       "id": 196,
