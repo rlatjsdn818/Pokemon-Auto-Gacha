@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 450,
-  "updatedAt": "2026-12-27T17:04:19.786Z",
+  "totalPulls": 451,
+  "updatedAt": "2026-12-27T21:22:52.899Z",
   "lastPull": {
-    "id": 191,
-    "name": "sunkern",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
+    "id": 924,
+    "name": "tandemaus",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
     "types": [
-      "grass"
+      "normal"
     ],
-    "totalStats": 180,
+    "totalStats": 305,
     "grade": "N",
-    "pulledAt": "2026-12-27T17:04:19.786Z"
+    "pulledAt": "2026-12-27T21:22:52.899Z"
   },
   "pulls": [
+    {
+      "id": 924,
+      "name": "tandemaus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-27T21:22:52.899Z"
+    },
     {
       "id": 191,
       "name": "sunkern",
@@ -115,17 +126,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-25T23:41:07.686Z"
-    },
-    {
-      "id": 807,
-      "name": "zeraora",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/807.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-25T19:58:11.082Z"
     }
   ],
   "pokemon": {
@@ -5048,6 +5048,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-06T00:43:47.199Z",
       "lastPulledAt": "2026-11-06T00:43:47.199Z"
+    },
+    "924": {
+      "id": 924,
+      "name": "tandemaus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-27T21:22:52.899Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T21:22:52.899Z",
+      "lastPulledAt": "2026-12-27T21:22:52.899Z"
     },
     "925": {
       "id": 925,
