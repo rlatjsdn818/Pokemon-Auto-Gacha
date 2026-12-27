@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 448,
-  "updatedAt": "2026-12-27T03:20:49.625Z",
+  "totalPulls": 449,
+  "updatedAt": "2026-12-27T10:34:43.083Z",
   "lastPull": {
-    "id": 848,
-    "name": "toxel",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png",
+    "id": 845,
+    "name": "cramorant",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
     "types": [
-      "electric",
-      "poison"
+      "flying",
+      "water"
     ],
-    "totalStats": 242,
-    "grade": "N",
-    "pulledAt": "2026-12-27T03:20:49.625Z"
+    "totalStats": 475,
+    "grade": "R",
+    "pulledAt": "2026-12-27T10:34:43.083Z"
   },
   "pulls": [
+    {
+      "id": 845,
+      "name": "cramorant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
+      "types": [
+        "flying",
+        "water"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-27T10:34:43.083Z"
+    },
     {
       "id": 848,
       "name": "toxel",
@@ -116,18 +128,6 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-12-25T14:24:56.340Z"
-    },
-    {
-      "id": 838,
-      "name": "carkol",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/838.png",
-      "types": [
-        "rock",
-        "fire"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-25T06:55:22.585Z"
     }
   ],
   "pokemon": {
@@ -4597,10 +4597,10 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-09-19T10:06:02.679Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T10:06:02.679Z",
-      "lastPulledAt": "2026-11-09T08:42:06.165Z"
+      "lastPulledAt": "2026-12-27T10:34:43.083Z"
     },
     "847": {
       "id": 847,
