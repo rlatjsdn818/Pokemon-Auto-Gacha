@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 447,
-  "updatedAt": "2026-12-26T23:50:20.500Z",
+  "totalPulls": 448,
+  "updatedAt": "2026-12-27T03:20:49.625Z",
   "lastPull": {
-    "id": 241,
-    "name": "miltank",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/241.png",
+    "id": 848,
+    "name": "toxel",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png",
     "types": [
-      "normal"
+      "electric",
+      "poison"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-26T23:50:20.500Z"
+    "totalStats": 242,
+    "grade": "N",
+    "pulledAt": "2026-12-27T03:20:49.625Z"
   },
   "pulls": [
+    {
+      "id": 848,
+      "name": "toxel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png",
+      "types": [
+        "electric",
+        "poison"
+      ],
+      "totalStats": 242,
+      "grade": "N",
+      "pulledAt": "2026-12-27T03:20:49.625Z"
+    },
     {
       "id": 241,
       "name": "miltank",
@@ -115,18 +128,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-25T06:55:22.585Z"
-    },
-    {
-      "id": 592,
-      "name": "frillish-male",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
-      "types": [
-        "water",
-        "ghost"
-      ],
-      "totalStats": 335,
-      "grade": "N",
-      "pulledAt": "2026-12-25T00:38:26.509Z"
     }
   ],
   "pokemon": {
@@ -4615,6 +4616,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T01:06:23.847Z",
       "lastPulledAt": "2026-12-17T01:06:23.847Z"
+    },
+    "848": {
+      "id": 848,
+      "name": "toxel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png",
+      "types": [
+        "electric",
+        "poison"
+      ],
+      "totalStats": 242,
+      "grade": "N",
+      "pulledAt": "2026-12-27T03:20:49.625Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T03:20:49.625Z",
+      "lastPulledAt": "2026-12-27T03:20:49.625Z"
     },
     "854": {
       "id": 854,
