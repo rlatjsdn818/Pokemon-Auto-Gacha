@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 453,
-  "updatedAt": "2026-12-28T08:26:46.016Z",
+  "totalPulls": 454,
+  "updatedAt": "2026-12-28T19:17:45.629Z",
   "lastPull": {
-    "id": 218,
-    "name": "slugma",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png",
+    "id": 173,
+    "name": "cleffa",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png",
     "types": [
-      "fire"
+      "fairy"
     ],
-    "totalStats": 250,
+    "totalStats": 218,
     "grade": "N",
-    "pulledAt": "2026-12-28T08:26:46.016Z"
+    "pulledAt": "2026-12-28T19:17:45.629Z"
   },
   "pulls": [
+    {
+      "id": 173,
+      "name": "cleffa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 218,
+      "grade": "N",
+      "pulledAt": "2026-12-28T19:17:45.629Z"
+    },
     {
       "id": 218,
       "name": "slugma",
@@ -114,17 +125,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-26T16:31:50.153Z"
-    },
-    {
-      "id": 725,
-      "name": "litten",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/725.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-12-26T10:25:19.278Z"
     }
   ],
   "pokemon": {
@@ -1052,10 +1052,10 @@
       "totalStats": 218,
       "grade": "N",
       "pulledAt": "2026-09-26T13:51:06.978Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T13:51:06.978Z",
-      "lastPulledAt": "2026-09-26T13:51:06.978Z"
+      "lastPulledAt": "2026-12-28T19:17:45.629Z"
     },
     "176": {
       "id": 176,
