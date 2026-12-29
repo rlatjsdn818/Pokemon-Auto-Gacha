@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 454,
-  "updatedAt": "2026-12-28T19:17:45.629Z",
+  "totalPulls": 455,
+  "updatedAt": "2026-12-29T02:28:51.002Z",
   "lastPull": {
-    "id": 173,
-    "name": "cleffa",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png",
+    "id": 99,
+    "name": "kingler",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
     "types": [
-      "fairy"
+      "water"
     ],
-    "totalStats": 218,
-    "grade": "N",
-    "pulledAt": "2026-12-28T19:17:45.629Z"
+    "totalStats": 475,
+    "grade": "R",
+    "pulledAt": "2026-12-29T02:28:51.002Z"
   },
   "pulls": [
+    {
+      "id": 99,
+      "name": "kingler",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-29T02:28:51.002Z"
+    },
     {
       "id": 173,
       "name": "cleffa",
@@ -114,17 +125,6 @@
       "totalStats": 180,
       "grade": "N",
       "pulledAt": "2026-12-26T20:21:05.519Z"
-    },
-    {
-      "id": 651,
-      "name": "quilladin",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/651.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-26T16:31:50.153Z"
     }
   ],
   "pokemon": {
@@ -648,10 +648,10 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-09-18T11:43:51.740Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T11:43:51.740Z",
-      "lastPulledAt": "2026-09-18T11:43:51.740Z"
+      "lastPulledAt": "2026-12-29T02:28:51.002Z"
     },
     "100": {
       "id": 100,
