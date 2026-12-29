@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 457,
-  "updatedAt": "2026-12-29T17:37:31.499Z",
+  "totalPulls": 458,
+  "updatedAt": "2026-12-29T22:49:22.139Z",
   "lastPull": {
-    "id": 193,
-    "name": "yanma",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
+    "id": 794,
+    "name": "buzzwole",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png",
     "types": [
       "bug",
-      "flying"
+      "fighting"
     ],
-    "totalStats": 390,
-    "grade": "N",
-    "pulledAt": "2026-12-29T17:37:31.499Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-29T22:49:22.139Z"
   },
   "pulls": [
+    {
+      "id": 794,
+      "name": "buzzwole",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-29T22:49:22.139Z"
+    },
     {
       "id": 193,
       "name": "yanma",
@@ -116,18 +128,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-12-27T10:34:43.083Z"
-    },
-    {
-      "id": 848,
-      "name": "toxel",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png",
-      "types": [
-        "electric",
-        "poison"
-      ],
-      "totalStats": 242,
-      "grade": "N",
-      "pulledAt": "2026-12-27T03:20:49.625Z"
     }
   ],
   "pokemon": {
@@ -4277,6 +4277,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T19:44:28.316Z",
       "lastPulledAt": "2026-12-19T17:20:23.990Z"
+    },
+    "794": {
+      "id": 794,
+      "name": "buzzwole",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-29T22:49:22.139Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T22:49:22.139Z",
+      "lastPulledAt": "2026-12-29T22:49:22.139Z"
     },
     "795": {
       "id": 795,
