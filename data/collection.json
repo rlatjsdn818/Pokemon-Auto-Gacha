@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 459,
-  "updatedAt": "2026-12-30T03:03:16.880Z",
+  "totalPulls": 460,
+  "updatedAt": "2026-12-30T10:33:23.439Z",
   "lastPull": {
-    "id": 50,
-    "name": "diglett",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+    "id": 133,
+    "name": "eevee",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
     "types": [
-      "ground"
+      "normal"
     ],
-    "totalStats": 265,
+    "totalStats": 325,
     "grade": "N",
-    "pulledAt": "2026-12-30T03:03:16.880Z"
+    "pulledAt": "2026-12-30T10:33:23.439Z"
   },
   "pulls": [
+    {
+      "id": 133,
+      "name": "eevee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-30T10:33:23.439Z"
+    },
     {
       "id": 50,
       "name": "diglett",
@@ -115,17 +126,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-27T21:22:52.899Z"
-    },
-    {
-      "id": 191,
-      "name": "sunkern",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 180,
-      "grade": "N",
-      "pulledAt": "2026-12-27T17:04:19.786Z"
     }
   ],
   "pokemon": {
@@ -853,6 +853,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-03T23:37:41.162Z",
       "lastPulledAt": "2026-11-03T23:37:41.162Z"
+    },
+    "133": {
+      "id": 133,
+      "name": "eevee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-30T10:33:23.439Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T10:33:23.439Z",
+      "lastPulledAt": "2026-12-30T10:33:23.439Z"
     },
     "139": {
       "id": 139,
