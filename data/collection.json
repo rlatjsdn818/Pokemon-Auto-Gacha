@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-30T10:33:23.439Z",
+  "totalPulls": 461,
+  "updatedAt": "2026-12-30T17:56:57.855Z",
   "lastPull": {
-    "id": 133,
-    "name": "eevee",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "id": 208,
+    "name": "steelix",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
     "types": [
-      "normal"
+      "steel",
+      "ground"
     ],
-    "totalStats": 325,
-    "grade": "N",
-    "pulledAt": "2026-12-30T10:33:23.439Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-30T17:56:57.855Z"
   },
   "pulls": [
+    {
+      "id": 208,
+      "name": "steelix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+      "types": [
+        "steel",
+        "ground"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T17:56:57.855Z"
+    },
     {
       "id": 133,
       "name": "eevee",
@@ -115,17 +128,6 @@
       "totalStats": 413,
       "grade": "R",
       "pulledAt": "2026-12-28T01:25:21.604Z"
-    },
-    {
-      "id": 924,
-      "name": "tandemaus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-27T21:22:52.899Z"
     }
   ],
   "pokemon": {
@@ -1259,6 +1261,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T23:28:58.985Z",
       "lastPulledAt": "2026-10-16T23:28:58.985Z"
+    },
+    "208": {
+      "id": 208,
+      "name": "steelix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+      "types": [
+        "steel",
+        "ground"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-30T17:56:57.855Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T17:56:57.855Z",
+      "lastPulledAt": "2026-12-30T17:56:57.855Z"
     },
     "209": {
       "id": 209,
