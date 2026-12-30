@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 458,
-  "updatedAt": "2026-12-29T22:49:22.139Z",
+  "totalPulls": 459,
+  "updatedAt": "2026-12-30T03:03:16.880Z",
   "lastPull": {
-    "id": 794,
-    "name": "buzzwole",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png",
+    "id": 50,
+    "name": "diglett",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
     "types": [
-      "bug",
-      "fighting"
+      "ground"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-29T22:49:22.139Z"
+    "totalStats": 265,
+    "grade": "N",
+    "pulledAt": "2026-12-30T03:03:16.880Z"
   },
   "pulls": [
+    {
+      "id": 50,
+      "name": "diglett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-30T03:03:16.880Z"
+    },
     {
       "id": 794,
       "name": "buzzwole",
@@ -116,18 +126,6 @@
       "totalStats": 180,
       "grade": "N",
       "pulledAt": "2026-12-27T17:04:19.786Z"
-    },
-    {
-      "id": 845,
-      "name": "cramorant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
-      "types": [
-        "flying",
-        "water"
-      ],
-      "totalStats": 475,
-      "grade": "R",
-      "pulledAt": "2026-12-27T10:34:43.083Z"
     }
   ],
   "pokemon": {
@@ -487,6 +485,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-26T23:27:05.449Z",
       "lastPulledAt": "2026-10-26T23:27:05.449Z"
+    },
+    "50": {
+      "id": 50,
+      "name": "diglett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-30T03:03:16.880Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T03:03:16.880Z",
+      "lastPulledAt": "2026-12-30T03:03:16.880Z"
     },
     "55": {
       "id": 55,
