@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 463,
-  "updatedAt": "2026-12-31T03:42:52.733Z",
+  "totalPulls": 464,
+  "updatedAt": "2026-12-31T11:37:55.518Z",
   "lastPull": {
-    "id": 953,
-    "name": "rellor",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/953.png",
+    "id": 636,
+    "name": "larvesta",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png",
     "types": [
-      "bug"
+      "bug",
+      "fire"
     ],
-    "totalStats": 270,
+    "totalStats": 360,
     "grade": "N",
-    "pulledAt": "2026-12-31T03:42:52.733Z"
+    "pulledAt": "2026-12-31T11:37:55.518Z"
   },
   "pulls": [
+    {
+      "id": 636,
+      "name": "larvesta",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/636.png",
+      "types": [
+        "bug",
+        "fire"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-31T11:37:55.518Z"
+    },
     {
       "id": 953,
       "name": "rellor",
@@ -116,17 +129,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-12-29T02:28:51.002Z"
-    },
-    {
-      "id": 173,
-      "name": "cleffa",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/173.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 218,
-      "grade": "N",
-      "pulledAt": "2026-12-28T19:17:45.629Z"
     }
   ],
   "pokemon": {
@@ -3537,10 +3539,10 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-10-04T00:43:11.295Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T00:43:11.295Z",
-      "lastPulledAt": "2026-10-04T00:43:11.295Z"
+      "lastPulledAt": "2026-12-31T11:37:55.518Z"
     },
     "637": {
       "id": 637,
