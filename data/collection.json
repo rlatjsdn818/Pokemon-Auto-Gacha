@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 465,
-  "updatedAt": "2026-12-31T18:58:51.732Z",
+  "totalPulls": 466,
+  "updatedAt": "2026-12-31T23:59:47.453Z",
   "lastPull": {
-    "id": 149,
-    "name": "dragonite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+    "id": 203,
+    "name": "girafarig",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png",
     "types": [
-      "dragon",
-      "flying"
+      "normal",
+      "psychic"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-31T18:58:51.732Z"
+    "totalStats": 455,
+    "grade": "R",
+    "pulledAt": "2026-12-31T23:59:47.453Z"
   },
   "pulls": [
+    {
+      "id": 203,
+      "name": "girafarig",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-31T23:59:47.453Z"
+    },
     {
       "id": 149,
       "name": "dragonite",
@@ -118,18 +130,6 @@
       "totalStats": 390,
       "grade": "N",
       "pulledAt": "2026-12-29T17:37:31.499Z"
-    },
-    {
-      "id": 730,
-      "name": "primarina",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/730.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-29T09:51:59.547Z"
     }
   ],
   "pokemon": {
@@ -1246,6 +1246,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-20T23:11:09.448Z",
       "lastPulledAt": "2026-10-20T23:11:09.448Z"
+    },
+    "203": {
+      "id": 203,
+      "name": "girafarig",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-31T23:59:47.453Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T23:59:47.453Z",
+      "lastPulledAt": "2026-12-31T23:59:47.453Z"
     },
     "205": {
       "id": 205,
