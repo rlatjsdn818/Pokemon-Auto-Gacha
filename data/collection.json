@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 466,
-  "updatedAt": "2026-12-31T23:59:47.453Z",
+  "totalPulls": 467,
+  "updatedAt": "2027-01-01T05:50:35.935Z",
   "lastPull": {
-    "id": 203,
-    "name": "girafarig",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/203.png",
+    "id": 290,
+    "name": "nincada",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png",
     "types": [
-      "normal",
-      "psychic"
+      "bug",
+      "ground"
     ],
-    "totalStats": 455,
-    "grade": "R",
-    "pulledAt": "2026-12-31T23:59:47.453Z"
+    "totalStats": 266,
+    "grade": "N",
+    "pulledAt": "2027-01-01T05:50:35.935Z"
   },
   "pulls": [
+    {
+      "id": 290,
+      "name": "nincada",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png",
+      "types": [
+        "bug",
+        "ground"
+      ],
+      "totalStats": 266,
+      "grade": "N",
+      "pulledAt": "2027-01-01T05:50:35.935Z"
+    },
     {
       "id": 203,
       "name": "girafarig",
@@ -118,18 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-29T22:49:22.139Z"
-    },
-    {
-      "id": 193,
-      "name": "yanma",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/193.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 390,
-      "grade": "N",
-      "pulledAt": "2026-12-29T17:37:31.499Z"
     }
   ],
   "pokemon": {
@@ -1806,6 +1806,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T04:09:25.396Z",
       "lastPulledAt": "2026-11-05T04:09:25.396Z"
+    },
+    "290": {
+      "id": 290,
+      "name": "nincada",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png",
+      "types": [
+        "bug",
+        "ground"
+      ],
+      "totalStats": 266,
+      "grade": "N",
+      "pulledAt": "2027-01-01T05:50:35.935Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T05:50:35.935Z",
+      "lastPulledAt": "2027-01-01T05:50:35.935Z"
     },
     "294": {
       "id": 294,
