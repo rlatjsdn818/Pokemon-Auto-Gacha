@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 468,
-  "updatedAt": "2027-01-01T14:08:44.409Z",
+  "totalPulls": 469,
+  "updatedAt": "2027-01-01T21:17:43.299Z",
   "lastPull": {
-    "id": 373,
-    "name": "salamence",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+    "id": 947,
+    "name": "brambleghast",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png",
     "types": [
-      "dragon",
-      "flying"
+      "grass",
+      "ghost"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2027-01-01T14:08:44.409Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2027-01-01T21:17:43.299Z"
   },
   "pulls": [
+    {
+      "id": 947,
+      "name": "brambleghast",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2027-01-01T21:17:43.299Z"
+    },
     {
       "id": 373,
       "name": "salamence",
@@ -119,17 +131,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-12-30T10:33:23.439Z"
-    },
-    {
-      "id": 50,
-      "name": "diglett",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 265,
-      "grade": "N",
-      "pulledAt": "2026-12-30T03:03:16.880Z"
     }
   ],
   "pokemon": {
@@ -5391,6 +5392,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T23:19:09.371Z",
       "lastPulledAt": "2026-09-28T13:43:53.366Z"
+    },
+    "947": {
+      "id": 947,
+      "name": "brambleghast",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png",
+      "types": [
+        "grass",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2027-01-01T21:17:43.299Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T21:17:43.299Z",
+      "lastPulledAt": "2027-01-01T21:17:43.299Z"
     },
     "948": {
       "id": 948,
