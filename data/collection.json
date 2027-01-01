@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 467,
-  "updatedAt": "2027-01-01T05:50:35.935Z",
+  "totalPulls": 468,
+  "updatedAt": "2027-01-01T14:08:44.409Z",
   "lastPull": {
-    "id": 290,
-    "name": "nincada",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/290.png",
+    "id": 373,
+    "name": "salamence",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
     "types": [
-      "bug",
-      "ground"
+      "dragon",
+      "flying"
     ],
-    "totalStats": 266,
-    "grade": "N",
-    "pulledAt": "2027-01-01T05:50:35.935Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2027-01-01T14:08:44.409Z"
   },
   "pulls": [
+    {
+      "id": 373,
+      "name": "salamence",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+      "types": [
+        "dragon",
+        "flying"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2027-01-01T14:08:44.409Z"
+    },
     {
       "id": 290,
       "name": "nincada",
@@ -118,18 +130,6 @@
       "totalStats": 265,
       "grade": "N",
       "pulledAt": "2026-12-30T03:03:16.880Z"
-    },
-    {
-      "id": 794,
-      "name": "buzzwole",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/794.png",
-      "types": [
-        "bug",
-        "fighting"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-29T22:49:22.139Z"
     }
   ],
   "pokemon": {
@@ -2233,10 +2233,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-10-15T01:40:49.436Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T01:40:49.436Z",
-      "lastPulledAt": "2026-10-15T01:40:49.436Z"
+      "lastPulledAt": "2027-01-01T14:08:44.409Z"
     },
     "377": {
       "id": 377,
