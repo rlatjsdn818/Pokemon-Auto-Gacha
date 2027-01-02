@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 471,
-  "updatedAt": "2027-01-02T08:52:39.117Z",
+  "totalPulls": 472,
+  "updatedAt": "2027-01-02T15:55:11.343Z",
   "lastPull": {
-    "id": 508,
-    "name": "stoutland",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png",
+    "id": 803,
+    "name": "poipole",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/803.png",
     "types": [
-      "normal"
+      "poison"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2027-01-02T08:52:39.117Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2027-01-02T15:55:11.343Z"
   },
   "pulls": [
+    {
+      "id": 803,
+      "name": "poipole",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/803.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2027-01-02T15:55:11.343Z"
+    },
     {
       "id": 508,
       "name": "stoutland",
@@ -118,17 +129,6 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-12-31T03:42:52.733Z"
-    },
-    {
-      "id": 113,
-      "name": "chansey",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/113.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-30T23:11:34.497Z"
     }
   ],
   "pokemon": {
@@ -4461,10 +4461,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-11-01T10:53:30.083Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T10:53:30.083Z",
-      "lastPulledAt": "2026-11-01T10:53:30.083Z"
+      "lastPulledAt": "2027-01-02T15:55:11.343Z"
     },
     "804": {
       "id": 804,
