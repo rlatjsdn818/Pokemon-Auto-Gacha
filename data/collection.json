@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 469,
-  "updatedAt": "2027-01-01T21:17:43.299Z",
+  "totalPulls": 470,
+  "updatedAt": "2027-01-02T02:00:05.264Z",
   "lastPull": {
-    "id": 947,
-    "name": "brambleghast",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png",
+    "id": 832,
+    "name": "dubwool",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/832.png",
     "types": [
-      "grass",
-      "ghost"
+      "normal"
     ],
-    "totalStats": 480,
+    "totalStats": 490,
     "grade": "R",
-    "pulledAt": "2027-01-01T21:17:43.299Z"
+    "pulledAt": "2027-01-02T02:00:05.264Z"
   },
   "pulls": [
+    {
+      "id": 832,
+      "name": "dubwool",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/832.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2027-01-02T02:00:05.264Z"
+    },
     {
       "id": 947,
       "name": "brambleghast",
@@ -120,17 +130,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-30T17:56:57.855Z"
-    },
-    {
-      "id": 133,
-      "name": "eevee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-12-30T10:33:23.439Z"
     }
   ],
   "pokemon": {
@@ -4666,6 +4665,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T13:26:09.804Z",
       "lastPulledAt": "2026-10-18T13:26:09.804Z"
+    },
+    "832": {
+      "id": 832,
+      "name": "dubwool",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/832.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2027-01-02T02:00:05.264Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T02:00:05.264Z",
+      "lastPulledAt": "2027-01-02T02:00:05.264Z"
     },
     "834": {
       "id": 834,
