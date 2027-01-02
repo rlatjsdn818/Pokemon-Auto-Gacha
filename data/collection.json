@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 470,
-  "updatedAt": "2027-01-02T02:00:05.264Z",
+  "totalPulls": 471,
+  "updatedAt": "2027-01-02T08:52:39.117Z",
   "lastPull": {
-    "id": 832,
-    "name": "dubwool",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/832.png",
+    "id": 508,
+    "name": "stoutland",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png",
     "types": [
       "normal"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2027-01-02T02:00:05.264Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2027-01-02T08:52:39.117Z"
   },
   "pulls": [
+    {
+      "id": 508,
+      "name": "stoutland",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2027-01-02T08:52:39.117Z"
+    },
     {
       "id": 832,
       "name": "dubwool",
@@ -118,18 +129,6 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-12-30T23:11:34.497Z"
-    },
-    {
-      "id": 208,
-      "name": "steelix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
-      "types": [
-        "steel",
-        "ground"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-30T17:56:57.855Z"
     }
   ],
   "pokemon": {
@@ -2944,6 +2943,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T23:41:40.147Z",
       "lastPulledAt": "2026-09-20T23:41:40.147Z"
+    },
+    "508": {
+      "id": 508,
+      "name": "stoutland",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/508.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2027-01-02T08:52:39.117Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T08:52:39.117Z",
+      "lastPulledAt": "2027-01-02T08:52:39.117Z"
     },
     "510": {
       "id": 510,
